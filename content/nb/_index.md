@@ -20,7 +20,7 @@ heimebryggjarar og ein lokal kornøl-demonstrasjon. Sidan då har
 festivalen vakse til å bli ei internasjonalt anerkjend hending.
 
 Festivalen vert driven som ein ideell organisasjon — alle inntekter
-går til å fiansiere neste års festival.
+går til å finansiere neste års festival.
 
 ### Høgdepunkt 2027
 
@@ -29,4 +29,4 @@ går til å fiansiere neste års festival.
 - **Føredrag** om gjærforsking, arkeologi og ølhistorie 
 - **Festivalmiddag** med saudehaud, tradisjonelt øl og lokale spesialitetar 
 - **Oppskåke** i gammalt eldhus frå 1700-talet 
-- **Keptinisbrygging** To litauarar bryggjer øl i ovn i hallen 
+- **Demobrygging** Demonstrasjon av tradisjonsbrygging i hallen
