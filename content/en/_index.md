@@ -30,4 +30,4 @@ year's festival.
 - **Lectures** on yeast genetics, archaeology, and brewing history
 - **Festival dinner** with saudehaud (sheep's head), traditional ales, and local specialities
 - **Oppskåke** in 18th century brewhouse
-- **Keptinis brewing** Two Lithuanians demonstrate oven brewing at the festival
+- **Demo brewing** A traditional beer brewed right in the hall itself.

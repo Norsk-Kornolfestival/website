@@ -3,6 +3,18 @@ title: Resultat NM i kornølbrygging
 description: Resultater fra Norgesmesterskapet i kornølbrygging, 2016–2025
 ---
 
+## 2026 (39 øl - kun 1 pr brygger)
+
+| Plassering | Brygger | Øl |
+|-----------|---------|-----|
+| 🥇 1. plass | Mika Laitinen | Juniper sahti |
+| 🥈 2. plass | Mildrid Mæhle | Rambo, heimabrygg med #2 Rivenes |
+| 🥉 3. plass | Jørund Geving | Stjørdalsøl med #9 Ebbegarden |
+| Publikumsfavoritt | Idar Nygård | Tradisjon konnjøl |
+| Beste nykommer | Nikolai Isdal og Trym Sæbø | Heimebrygg 5t. kok |
+
+[Dommerskjema](/nyheter/2026-12-14-dommerskjema/)
+
 ## 2025 (60 øl)
 
 | Plassering | Brygger | Øl |
